@@ -32,4 +32,4 @@ Ce projet montre des applications de l'IA dans plusieurs domaines : il combine d
 
     Le code source est public sur GitHub.
 
-    [:fontawesome-brands-github: Voir sur GitHub](https://github.com/alexiscarbillet/info_invest){ .md-button }
+    [:fontawesome-brands-github: Voir sur GitHub](https://github.com/alexiscarbillet/auto-newsletters){ .md-button }
