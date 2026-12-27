@@ -32,4 +32,4 @@ This project demonstrates applications of AI across multiple domains, combining 
 
     The source code is public on GitHub.
 
-    [:fontawesome-brands-github: View on GitHub](https://github.com/alexiscarbillet/info_invest){ .md-button }
+    [:fontawesome-brands-github: View on GitHub](https://github.com/alexiscarbillet/auto-newsletters){ .md-button }
