@@ -5,7 +5,7 @@ description: Mozilla Firefox extensions for productivity, analytics, and customi
 
 # Mozilla Firefox plugins
 
-Mozilla Firefox extensions and add-ons. The code is in a private GitHub repository.
+Mozilla Firefox extensions and add-ons. The code is on [GitHub](https://github.com/alexiscarbillet/archive_code/tree/main/firefox_plugins).
 
 | Add-on | Description |
 | ------ | ----------- |

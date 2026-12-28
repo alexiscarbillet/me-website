@@ -5,7 +5,7 @@ description: "Des extensions Mozilla Firefox pour la productivité, l'analyse et
 
 # Modules Mozilla Firefox
 
-Des extensions et modules pour Mozilla Firefox. Le code est dans un dépôt GitHub privé.
+Des extensions et modules pour Mozilla Firefox. Le code est sur [GitHub](https://github.com/alexiscarbillet/archive_code/tree/main/firefox_plugins).
 
 | Module | Description |
 | ------ | ----------- |
