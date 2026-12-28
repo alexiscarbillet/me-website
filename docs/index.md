@@ -54,6 +54,14 @@ Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 ap
 
     [:octicons-arrow-right-24: AI projects](projects/ai/index.md)
 
+-   :fontawesome-solid-mobile-screen:{ .lg .middle } __Apps__
+
+    ---
+
+    Two offline Android learning apps, for technology and for grammar, and a condo finder built on open data.
+
+    [:octicons-arrow-right-24: Apps](projects/apps/index.md)
+
 -   :fontawesome-solid-box-archive:{ .lg .middle } __Archive__
 
     ---

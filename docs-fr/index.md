@@ -54,6 +54,14 @@ En dehors du travail, j'exploite un [laboratoire Kubernetes maison](projects/hom
 
     [:octicons-arrow-right-24: Projets d'IA](projects/ai/index.md)
 
+-   :fontawesome-solid-mobile-screen:{ .lg .middle } __Applications__
+
+    ---
+
+    Deux applications Android d'apprentissage hors ligne, pour la technologie et la grammaire, et un outil de recherche de condos fondé sur les données ouvertes.
+
+    [:octicons-arrow-right-24: Applications](projects/apps/index.md)
+
 -   :fontawesome-solid-box-archive:{ .lg .middle } __Archives__
 
     ---

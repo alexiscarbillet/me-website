@@ -94,6 +94,12 @@ nav = [
       { "AI Newsletter" = "projects/ai/newsletter.md" },
       { "Invest Tools" = "projects/ai/invest-tools.md" },
     ] },
+    { "Apps" = [
+      "projects/apps/index.md",
+      { "DuoTech" = "projects/apps/duotech.md" },
+      { "DuoGrammar" = "projects/apps/duogrammar.md" },
+      { "Condo Finder" = "projects/apps/condo-finder.md" },
+    ] },
     { "Archive" = [
       "projects/archive/index.md",
       { "Websites" = "projects/archive/websites.md" },
